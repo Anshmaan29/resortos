@@ -46,7 +46,7 @@ export default function PrivacyPage() {
           </section>
           <section id="contact">
             <h2>Contact the hotel</h2>
-            <p>For privacy questions or a data request, contact your property’s reception in person. Villa Sol reception: +91 93522 04825. Lakshmi Palace reception: <a href="tel:+919829204128" className="font-medium text-brand underline underline-offset-4">+91 98292 04128</a>. Please provide enough information to identify your booking without sending identity document photos or passwords through an unverified channel.</p>
+            <p>For privacy questions or a data request, contact your property’s reception in person. Villa Sol reception: +91 93522 04825. Please provide enough information to identify your booking without sending identity document photos or passwords through an unverified channel.</p>
           </section>
         </div>
       </article>
